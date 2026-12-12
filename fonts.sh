@@ -138,7 +138,7 @@ generate_target() {
   gen_font "$fonts_dir/FontTimezone" "$(scale "$TIMEZONE" "$screen")" "$UPPER"        "256x256,512x512"
   gen_font "$fonts_dir/FontNumbers"  "$(scale "$NUMBERS"  "$screen")" "$DIGITS"       "256x256,512x512"
   gen_font "$fonts_dir/FontWatch"    "$(scale "$WATCH"    "$screen")" "$DIGITS"       "512x512,1024x1024"
-  gen_font "$fonts_dir/FontSecond"  "$(scale "$SECONDS"  "$screen")" "$DIGITS"       "256x256,512x512"
+  gen_font "$fonts_dir/FontSecond"   "$(scale "$SECONDS"  "$screen")" "$DIGITS"       "256x256,512x512"
 }
 
 ########

@@ -14,3 +14,7 @@
 *.prg
 *-settings.json
 *.prg.debug.xml
+
+# Generated Fonts
+/resources/fonts/
+/resources-*/fonts/
